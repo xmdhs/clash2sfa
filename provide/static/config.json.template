@@ -77,7 +77,6 @@
             "inet6_address": "2001:0470:f9da:fdfa::1/64",
             "domain_strategy": "prefer_ipv4",
             "strict_route": true,
-            "mtu": 9000,
             "endpoint_independent_nat": true,
             "sniff": true,
             "auto_route": true
